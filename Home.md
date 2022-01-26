@@ -4,8 +4,8 @@ Welcome to the TableauKnowledges wiki!
 
 とりあえず整理は後でするので
 - 関連情報の記載URL
-- QA対応
-- 参考にしたViz
+- 参考になるViz
+- 問い合わせの多そうなQA対応
 
 などなど、貼っていければと思っています。
 

@@ -44,6 +44,12 @@ Welcome to the TableauKnowledges wiki!
 - e-Stat (政府統計) のTableau Webデータコネクタを作った話
   - https://qiita.com/Arahabica/items/944427a26abfc48a83aa
 
+- ダミーデータの生成
+  - PythonのNumPyとFakerパッケージを使ってダミーデータを作成する
+    - https://qiita.com/ogamiki/items/4821173ca713a6b77510
+  - TestData 作成ライブラリ Mimesisの紹介
+    - https://qiita.com/sin_hayasi/items/0253fcc5793ce2408ad7
+
 ## 参考になるViz
 
 - LINPACK for Tableauの業種ごとViz集

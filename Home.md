@@ -2,7 +2,61 @@ Welcome to the TableauKnowledges wiki!
 
 # Tableauナレッジ集
 
-- 1
-    - 1のURL
-- 2
-    - 2のURL
+とりあえず整理は後でするので
+- 関連情報の記載URL
+- QA対応
+- 参考にしたViz
+
+などなど、貼っていければと思っています。
+
+## 関連情報の記載URL
+
+- DATA Saber
+  - https://datasaber.world/
+
+- これだけ守れば見やすくなるデザインの基礎
+  - https://speakerdeck.com/kinakobooster/koredakeshou-rebajian-yasukunarudezainfalseji-chu
+
+- Googleデータセットサーチ
+  - https://datasetsearch.research.google.com/
+
+- Kaggle Datasets
+  - https://www.kaggle.com/datasets
+
+- ビジュアルボキャブラリー
+  - https://github.com/Financial-Times/chart-doctor/blob/main/visual-vocabulary/Visual-vocabulary-JP.pdf
+
+- WorkoutWednesday（WoW）の日本語解説ブログ
+  - https://zenn.dev/rsugimura/articles/22f5c9803ffb29?fbclid=IwAR2_b9ZXBfG1eo42lqqFxpm94Sne3XVd7bFLKe5EaYq4buMDNBfPpWKoC0Y
+
+- 公式のSalesForceのテンプレート（デフォルトテーブル仕様用）ダウンロードサイト　※マルケトとか他のメジャーどころもあり
+  - https://www.tableau.com/products/accelerators
+
+- Techplay（Tableau）のイベント一覧
+  - https://techplay.jp/event/search?keyword=Tableau
+
+- QC検定
+  - https://mattsun-chem.com/qc-quality-control/
+
+- Tableau Web Data Connector
+  - http://wdc.dataconcerto.jp/
+
+- e-Stat (政府統計) のTableau Webデータコネクタを作った話
+  - https://qiita.com/Arahabica/items/944427a26abfc48a83aa
+
+## 参考になるViz
+
+- LINPACK for Tableauの業種ごとViz集
+  - https://linpack-for-tableau.com/tableau-dashboards/
+
+- ストーリーテーリングとか表現で引き合いに出す事の多いViz
+  - https://public.tableau.com/app/profile/yoshihito.kimura/viz/5_679/1
+
+- AI x BI連携:MAGELLAN BLOCKSでネジ不良品を識別し可視化してみよう！
+  - http://lovedata.main.jp/2020/02/21/magellanbloks_image_detecion/
+
+- Tableau製造業ユーザー会_ハンズオン勉強会レイアウト図マッピング
+  - https://note.com/knockknock_at/n/n0bc5c69954c4
+
+- IoTセンサー（トマト育成）
+  - https://public.tableau.com/app/profile/.88583974/viz/_IoT/1

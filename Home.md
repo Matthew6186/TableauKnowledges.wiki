@@ -54,6 +54,9 @@ Welcome to the TableauKnowledges wiki!
   - https://webmarks.co.jp/ga-demo/
   - https://support.google.com/analytics/answer/6367342?hl=ja
 
+- Stairway_to_Saber
+  - https://onedrive.live.com/redir?resid=B47F23D8A0DC7CAB%21115110&authkey=%21Ajwcus75kuONvY0
+
 ## 参考になるViz
 
 - LINPACK for Tableauの業種ごとViz集

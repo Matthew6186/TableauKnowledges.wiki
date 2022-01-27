@@ -50,6 +50,10 @@ Welcome to the TableauKnowledges wiki!
   - TestData 作成ライブラリ Mimesisの紹介
     - https://qiita.com/sin_hayasi/items/0253fcc5793ce2408ad7
 
+- Google Analyticsのデモアカウント
+  - https://webmarks.co.jp/ga-demo/
+  - https://support.google.com/analytics/answer/6367342?hl=ja
+
 ## 参考になるViz
 
 - LINPACK for Tableauの業種ごとViz集

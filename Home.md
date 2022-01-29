@@ -57,6 +57,10 @@ Welcome to the TableauKnowledges wiki!
 - Stairway_to_Saber
   - https://onedrive.live.com/redir?resid=B47F23D8A0DC7CAB%21115110&authkey=%21Ajwcus75kuONvY0
 
+- Tableau GA ユーザーグループ 発足記念・初回MeetUp｜TableauをGAに接続する方法を中心に
+  - https://youtu.be/E5XvSbhKfaQ
+
+
 ## 参考になるViz
 
 - LINPACK for Tableauの業種ごとViz集

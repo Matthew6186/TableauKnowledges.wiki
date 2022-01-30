@@ -80,3 +80,7 @@ Welcome to the TableauKnowledges wiki!
 
 - IoTセンサー（トマト育成）
   - https://public.tableau.com/app/profile/.88583974/viz/_IoT/1
+
+## 問い合わせの多そうなQA対応
+
+- [[testpage|test_page]]

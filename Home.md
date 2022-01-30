@@ -83,4 +83,4 @@ Welcome to the TableauKnowledges wiki!
 
 ## 問い合わせの多そうなQA対応
 
-- [[testpage|test_page]]
+- [[3.HandsOn IntermediateIで必要なtdsxファイルをTableauPublicで開く|3.HandsOn IntermediateIで必要なtdsxファイルをTableauPublicで開く]]

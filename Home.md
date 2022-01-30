@@ -83,5 +83,5 @@ Welcome to the TableauKnowledges wiki!
 
 ## 問い合わせの多そうなQA対応
 
-- 3.HandsOn IntermediateIで必要なtdsxファイルをTableauPublicで開く
-  - [[クリックで開く|3.HandsOn IntermediateIで必要なtdsxファイルをTableauPublicで開く]]
+- tdsxファイルをTableauPublicで開く
+  - [[クリックで開く|tdsxファイルをTableauPublicで開く]]

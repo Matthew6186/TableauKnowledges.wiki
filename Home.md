@@ -11,7 +11,7 @@ Welcome to the TableauKnowledges wiki!
 
 ## 関連情報の記載URL
 
-- Tableau community hub
+- Tableau Login Hub
   - https://www.tableau.com/ja-jp/tableau-login-hub
 
 - DATA Saber

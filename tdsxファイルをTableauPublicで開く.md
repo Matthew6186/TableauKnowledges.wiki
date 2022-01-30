@@ -1,6 +1,6 @@
 # Q.
 
-- ![エラー画像](/imgaes/20220130_001.gif)
+- ![エラー画像](https://github.com/Matthew6186/TableauKnowledges/wiki/imgaes/20220130_001.gif)
 
 - .tdsxファイルをTableauPublicで開こうとすると、エラーメッセージが表示されて読み込めない
 - 3.HandsOn-IntermediateIで必要な「サンプル - スーパーストア - メーカー情報.tdsx」が読み込めず、Ordが進められない

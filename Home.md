@@ -84,6 +84,9 @@ Welcome to the TableauKnowledges wiki!
 - 清水港のViz（DDB酒井さんが手伝ったやつ）
   - https://public.tableau.com/app/profile/.57114449/viz/_16424094781400/sheet0?fbclid=IwAR14GzALn74hGhLF-ci4vW1Ftd5M5FOEFkwPVMA2q5zJjBDIyp-MzGChg90
 
+- 玉井さんのふるさと納税Viz
+  - https://public.tableau.com/app/profile/tamaball38175/viz/sample220127/1?fbclid=IwAR252vC6c4R7QnOVjrtbEWGPJYN9kHKCnn_v8meLxMSmPLsBH0G6YHwKG1Q
+
 ## 問い合わせの多そうなQA対応
 
 - tdsxファイルをTableauPublicで開く

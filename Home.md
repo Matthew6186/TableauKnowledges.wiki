@@ -91,3 +91,5 @@ Welcome to the TableauKnowledges wiki!
 
 - tdsxファイルをTableauPublicで開く
   - [[クリックで開く|tdsxファイルをTableauPublicで開く]]
+- GoogleスプレッドシートをTableauPublicに接続する際のOauth認証設定
+  - https://help.tableau.com/current/server/ja-jp/config_oauth_google.htm

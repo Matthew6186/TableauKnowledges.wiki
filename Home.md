@@ -93,3 +93,5 @@ Welcome to the TableauKnowledges wiki!
   - [[クリックで開く|tdsxファイルをTableauPublicで開く]]
 - GoogleスプレッドシートをTableauPublicに接続する際のOauth認証設定
   - https://help.tableau.com/current/server/ja-jp/config_oauth_google.htm
+- 初期ノードの構成時に ServiceOperationTimeoutException エラーが発生して Tableau Server 2020.4 のインストールが失敗する
+  - https://kb.tableau.com/articles/issue/Install-Tableau-Server-2020-4-fails-at-configure-initial-node-with-ServiceOperationTimeoutException-error?lang=ja-jp

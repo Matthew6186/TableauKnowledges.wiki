@@ -63,6 +63,8 @@ Welcome to the TableauKnowledges wiki!
 - Tableau GA ユーザーグループ 発足記念・初回MeetUp｜TableauをGAに接続する方法を中心に
   - https://youtu.be/E5XvSbhKfaQ
 
+- 視覚的分析のベストプラクティス
+  - https://www.tableau.com/sites/default/files/media/Whitepapers/visualanalysisbestpractices_jp.pdf
 
 ## 参考になるViz
 

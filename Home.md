@@ -92,6 +92,10 @@ Welcome to the TableauKnowledges wiki!
 - 玉井さんのふるさと納税Viz
   - https://public.tableau.com/app/profile/tamaball38175/viz/sample220127/1?fbclid=IwAR252vC6c4R7QnOVjrtbEWGPJYN9kHKCnn_v8meLxMSmPLsBH0G6YHwKG1Q
 
+## 関連書籍
+- データ視覚化のデザイン(永田ゆかり)
+  - https://www.amazon.co.jp/dp/4815604053
+
 ## 問い合わせの多そうなQA対応
 
 - tdsxファイルをTableauPublicで開く

@@ -66,6 +66,9 @@ Welcome to the TableauKnowledges wiki!
 - 視覚的分析のベストプラクティス
   - https://www.tableau.com/sites/default/files/media/Whitepapers/visualanalysisbestpractices_jp.pdf
 
+- 杉村さんのZenn
+  - https://zenn.dev/rsugimura
+
 ## 参考になるViz
 
 - LINPACK for Tableauの業種ごとViz集

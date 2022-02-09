@@ -96,6 +96,9 @@ Welcome to the TableauKnowledges wiki!
 - データ視覚化のデザイン(永田ゆかり)
   - https://www.amazon.co.jp/dp/4815604053
 
+- Tableauで始めるデータサイエンス
+  - https://www.amazon.co.jp/dp/4798060259/
+
 ## 問い合わせの多そうなQA対応
 
 - tdsxファイルをTableauPublicで開く

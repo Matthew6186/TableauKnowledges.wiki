@@ -17,6 +17,9 @@ Welcome to the TableauKnowledges wiki!
 - DATA Saber
   - https://datasaber.world/
 
+- Stairway_to_Saber
+  - https://onedrive.live.com/redir?resid=B47F23D8A0DC7CAB%21115110&authkey=%21Ajwcus75kuONvY0
+
 - これだけ守れば見やすくなるデザインの基礎
   - https://speakerdeck.com/kinakobooster/koredakeshou-rebajian-yasukunarudezainfalseji-chu
 
@@ -56,9 +59,6 @@ Welcome to the TableauKnowledges wiki!
 - Google Analyticsのデモアカウント
   - https://webmarks.co.jp/ga-demo/
   - https://support.google.com/analytics/answer/6367342?hl=ja
-
-- Stairway_to_Saber
-  - https://onedrive.live.com/redir?resid=B47F23D8A0DC7CAB%21115110&authkey=%21Ajwcus75kuONvY0
 
 - Tableau GA ユーザーグループ 発足記念・初回MeetUp｜TableauをGAに接続する方法を中心に
   - https://youtu.be/E5XvSbhKfaQ
